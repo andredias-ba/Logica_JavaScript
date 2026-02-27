@@ -1,0 +1,7 @@
+// 10) Resto da divisão (operador %).
+let dividendo = 29;
+let divisor = 5;
+let resto = dividendo % divisor;
+console.log("O Resto de " + dividendo + " % " + divisor + " = ", resto);  // COM CONCATENAÇÃO
+
+console.log(`Resto de ${dividendo} % ${divisor} =`, resto);  // COM CRASE

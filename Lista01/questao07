@@ -1,0 +1,6 @@
+// 7) Média de três notas (Number).
+let n1 = 7.5;
+let n2 = 8.0;
+let n3 = 9.2;
+let media = (n1 + n2 + n3) / 3; // soma e divide por 3
+console.log("Média:", media.toFixed(2));

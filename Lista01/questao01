@@ -1,0 +1,5 @@
+// 1) Declare duas variáveis inteiras, some-as e imprima o resultado.
+let a = 12;      // entrada simplificada (inteiro)
+let b = 8;       // entrada simplificada (inteiro)
+let soma = a + b; // soma dos inteiros
+console.log("Soma:", soma);

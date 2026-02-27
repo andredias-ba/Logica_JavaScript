@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Calculadora    </title>
+</head>
+<body>
+    <h1> <center> <script> document.write("CABEÇALHO DA PÁGINA") </script> </h1></center>
+    
+    <center>
+    <p id="teste"> TEXTO INICIAL DO PARÁGRAFO</p>
+    <button onclick="mudarTexto()">MUDAR O TEXTO</button> <br>
+
+    <button onclick="pedirNome()">DIGITE SEU NOME</button> <br>
+    <p id="nomeHTML"> meu nome</p>
+    <br>
+
+    <button onclick="pedirNr1()">DIGITE PRIMEIRO NÚMERO</button>  <br>
+    <p id="nr1"> nr 1</p>
+    
+    <button onclick="pedirNr2()">DIGITE SEGUNDO NÚMERO</button>    <br>
+    <p id="nr2"> nr 2</p>
+        
+    <button onclick="soma()">SOMA</button> <br>
+    <p id="soma"> soma: </p>
+     
+    <button onclick="subtracao()">SUBTRAÇÃO</button>    <br>
+    <p id="subt"> subtração: </p>
+    
+    <button onclick="multiplicacao()">MULTIPLICAÇÃO</button>   <br>
+    <p id="mult"> Multiplicação: </p>
+    
+    <button onclick="divisao()">DIVISÃO</button> <br>
+    <p id="divi"> Divisão: </p>
+    
+    </center>
+
+    
+<script>
+    var nr1;
+    var nr2;
+    var resultado;
+
+    function mudarTexto(){
+        document.getElementById("teste").innerHTML = "NOVO TEXTO DO PARÁGRAFO"
+    }
+
+    function pedirNome(){
+        const nome = prompt("Digite seu nome");
+        document.getElementById("nomeHTML").innerHTML = nome;
+    }
+
+    function pedirNr1(){
+        nr1 = Number(prompt("Digite 1º Nr"));
+        document.getElementById("nr1").innerHTML = "primeiro número:" + nr1;
+    }
+
+    function pedirNr2(){
+        nr2 = Number(prompt("Digite 2º Nr"));
+        document.getElementById("nr2").innerHTML = "segundo número:" + nr2;
+    }
+
+    function soma(){
+        resultado = nr1 + nr2;
+        document.getElementById("soma").innerHTML = "Soma:" + resultado;
+    }
+
+    function subtracao(){
+        resultado = nr1 - nr2;
+        document.getElementById("subt").innerHTML = "Subtração:" + resultado;
+    }
+
+    function multiplicacao(){
+        resultado = nr1 * nr2;
+        document.getElementById("mult").innerHTML = "Multiplicação:" + resultado;
+    }
+
+    function divisao(){
+        resultado = nr1 / nr2;
+        document.getElementById("divi").innerHTML = "Divisão:" + resultado;
+    }
+</script>
+
+</body>
+</html>

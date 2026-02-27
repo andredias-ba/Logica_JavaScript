@@ -1,0 +1,6 @@
+// 4) Constante PI e área de um círculo de raio 5.
+const PI = 3.14159; // Math.PI é uma opção, mas vamos seguir o enunciado
+let raio = 5;
+//let area = PI * raio * raio; // área = PI * r**2
+let area = PI * raio**2; 
+console.log("Área do círculo:", area.toFixed(2)); // .toFixed determina o nr de casas decimais exibidas

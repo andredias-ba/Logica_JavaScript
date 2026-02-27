@@ -1,0 +1,7 @@
+// 12) Variável booleana baseada em comparação de duas variáveis numéricas.
+let numA = 15;
+let numB = 20;
+let ehMaior = numA < numB; // comparação retorna true ou false
+let ehMenor = numA > numB; // comparação retorna true ou false
+console.log(`${numA} > ${numB}?`, ehMaior);
+console.log(`${numA} < ${numB}?`, ehMenor);

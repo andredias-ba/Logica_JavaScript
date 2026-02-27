@@ -1,0 +1,7 @@
+// 16) Concatenação de String com número inteiro.
+let nome = 'Andre';
+let idade = 50;
+let mensagem = 'Olá, ' + nome + '! Você tem ' + idade + ' anos.'; // concatenação
+// Alternativa com template string: const mensagem = `Olá, ${nome}! Você tem ${idade} anos.`;
+console.log(mensagem);
+

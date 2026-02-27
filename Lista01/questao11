@@ -1,0 +1,5 @@
+// 11) Divisão de dois números de ponto flutuante.
+let p1 = 7.75;
+let p2 = 2.44;
+let resultado = p1 / p2;
+console.log('Resultado da divisão:', resultado);  // FUNCIONA COM ASPAS SIMPLES TB

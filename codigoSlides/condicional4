@@ -1,0 +1,14 @@
+// 4) Verificar se inteiro é par/ímpar e armazenar em P ou I
+let numero = 15; // troque para testar
+let P = null;    // P armazena números pares
+let I = null;    // I armazena números ímpares
+
+if (numero % 2 === 0) {
+  P = numero; // quando for par, vai para P
+} else {
+  I = numero; // quando for ímpar, vai para I
+}
+
+console.log('P =', P);
+console.log('I =', I);
+

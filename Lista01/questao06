@@ -1,0 +1,7 @@
+// 6) Concatenação de duas strings em uma terceira variável.
+let s1 = "Programador";
+let s2 = "Full Stack";
+let s3 = s1 + ' ' + s2; // concatenação simples
+let segundaOpcao = `${s1} ${s2}`; // Alternativamente:`${s1} ${s2}`;  COM CRASE ` `
+console.log("Concatenação Simples:", s3);
+console.log("Segunda Opção:", segundaOpcao);

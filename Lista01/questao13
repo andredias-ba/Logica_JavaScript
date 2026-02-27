@@ -1,0 +1,7 @@
+// 13) Divisão por zero em JavaScript NÃO lança erro de execução.
+// Para número diferente de zero dividido por 0, o resultado é Infinity; 0/0 resulta em NaN.
+let num = 10;
+let divPorZero = num / 0;   // Infinity
+let zeroPorZero = 0 / 0;    // NaN (Not-a-Number)
+console.log("10 / 0 =", divPorZero);
+console.log("0 / 0 =", zeroPorZero);

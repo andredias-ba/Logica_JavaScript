@@ -1,0 +1,9 @@
+// 14) Quantas semanas há em 365 dias.
+// Biblioteca Math - Math.floor - parte inteira de uma divisão
+const DIAS_SEMANA = 7;
+let totalDias = 365;
+let semanasExatas = totalDias / DIAS_SEMANA;           // valor decimal
+let semanasCompletas = Math.floor(semanasExatas);      // semanas inteiras
+let diasRestantes = totalDias % DIAS_SEMANA;           // dias que sobram
+console.log("Semanas (decimal):", semanasExatas.toFixed(2));
+console.log("Semanas completas:", semanasCompletas, "— Dias restantes:", diasRestantes);

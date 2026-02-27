@@ -1,0 +1,7 @@
+// 9) Incremento e decremento com ++ e --.
+let valor = 10;
+console.log("Valor Original:", valor);
+valor++; // incrementa 1
+console.log("Após incremento (++):", valor);
+valor--; // decrementa 1
+console.log("Após decremento (--):", valor);

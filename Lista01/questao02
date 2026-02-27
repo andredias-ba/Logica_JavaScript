@@ -1,0 +1,6 @@
+// 2) Em JavaScript, todo número é do tipo 'number' (ponto flutuante de 64 bits).
+// Usamos valores inteiros e decimais para ilustrar.
+let inteiro = 25;       // representa um inteiro
+let decimal = 3.75;     // representa um 'double' (decimal)
+console.log("Inteiro:", inteiro);
+console.log("Decimal:", decimal);
